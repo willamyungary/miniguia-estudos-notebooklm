@@ -4,7 +4,7 @@ Projeto de prática do bootcamp Cibersegurança Riachuelo - DIO
 ## contexto e objetivos
 O assunto escolhido por mim para meu caderno temático foi: **Um guia definitivo para o DEV do Futuro: Do zero a arquiteto de software na era da IA**.
 
-O principal objetivo dos meus estudos, tendo como resultado final um **guia prático** para iniciantes ou pessoas como eu, na faixa etária 40+ que estão vindo de outras áreas em busca de uma transição de carreira programador nestes tempos de Inteligência Artificial.
+O principal objetivo dos meus estudos, tendo como resultado final um **guia prático, descontraído e ilustrado** para iniciantes ou pessoas como eu, na faixa etária 40+ que estão vindo de outras áreas em busca de uma transição de carreira programador nestes tempos de Inteligência Artificial.
 
 Neste meu início de projeto de transição de carreira, tenho lido e ouvido muitas pessoas, várias inclusive que estão no mercado e tem experiência de anos de programação, dizendo que o futuro é incerto devido a chegada massiva da IA. Particularmente acredito que haverão mudanças, principalmente como ocorre no processo de evolução, onde os "extintos" serão aqueles sem capacidade de evoluir e se aprimorarem.
 
