@@ -11,7 +11,6 @@ Neste meu início de projeto de transição de carreira, tenho lido e ouvido mui
 ## fontes pesquisadas
 * https://www.linkedin.com/pulse/construir-software-vai-muito-al%C3%A9m-de-escrever-c%C3%B3digo-e-gustavo-soares-f8ygf/
 * https://dev.to/vinicius3w/arquitetura-de-software-e-design-assistido-por-ia-quem-decide-afinal-1coc
-* https://www.crazystack.com.br/2025/arquitetura-de-software-na-era
 * https://www.ibm.com/br-pt/think/news/ai-write-code-can-beat-software-engineers
 * https://www.ibm.com/br-pt/think/topics/ai-in-software-development
 * https://aiotbrasil.com.br/noticias/5-soft-skills-essenciais-para-desenvolvedores-de-software-na-era-da-ia/
